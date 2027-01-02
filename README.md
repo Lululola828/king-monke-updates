@@ -5,7 +5,7 @@
 - [King Monke](https://github.com/Lululola828/king-monke-updates/raw/main/apk/KingMonke.apk) - the normal game
 - [King Monke Admin](https://github.com/Lululola828/king-monke-updates/raw/main/apk/KingMonke_Admin.apk) - the one with the mod menu
 
-Both are version 3. Put the APK on your headset once (for example with SideQuest). After that the game gets its updates from here by itself.
+Both are version 4 and work on Quest 2, 3, 3S and Pro. Put the APK on your headset once (for example with SideQuest). After that the game gets its updates from here by itself.
 
 ## Updates
 
